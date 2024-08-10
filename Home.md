@@ -1,4 +1,4 @@
-### Welcome to the JeopardyPi wiki!
+# Welcome to the JeopardyPi wiki!
 
 ## The team
 Meet the genius minds behind this cutting edge piece of family game night technology.
