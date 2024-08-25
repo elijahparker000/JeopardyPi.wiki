@@ -5,4 +5,5 @@ In your terminal, run the command:
 sudo raspi-config
 ```
 
-This will open up a settings menu. Use your arrow keys to navigate to > Advanced Options
+This will open up a settings menu. Use your arrow keys to navigate to 
+> Advanced Options
