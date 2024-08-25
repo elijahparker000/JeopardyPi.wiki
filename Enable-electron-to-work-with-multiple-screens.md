@@ -5,5 +5,4 @@ In your terminal, run the command:
 sudo raspi-config
 ```
 
-This will open up a settings menu. Use your arrow keys to navigate to 
-> Advanced Options
+This will open up a settings menu. Use your arrow keys to navigate to "6 Advanced Options" and press Enter. Next, navigate to "A6 Wayland" and press Enter. Now navigate to "W1 X11" and press Enter. This makes sure that we're using the X11 backend and not the Wayfire or Labwc ones. Once you've selected the X11 backend, you can navigate to the bottom and select the Finish button. It should prompt you to restart your Raspi. Go ahead and restart. Once you've booted back up you should be able to run the app from the two_screens branch of the repo and see the GUI show up on two different monitors. Also, it should work fine with only one monitor connected as well, but another screen of some kind will probably make development easier as we move forward.
